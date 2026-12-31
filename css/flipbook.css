@@ -1,0 +1,332 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Be Vietnam Pro", "Montserrat", sans-serif;
+  color: #F7F3E8;
+  background: #140507;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Luxury Dark Lacquer & Rosewood Studio Backdrop */
+.studio-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(92, 20, 28, 0.78) 0%, rgba(42, 9, 13, 0.92) 48%, #120406 100%),
+    radial-gradient(circle at 20% 80%, rgba(212, 168, 83, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 80% 20%, rgba(212, 168, 83, 0.07) 0%, transparent 45%);
+  pointer-events: none;
+}
+
+/* Top Bar */
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 54px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 30;
+  pointer-events: none;
+}
+
+.top-bar-left {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.top-title {
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: #F5DFB0;
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.top-subtitle {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(247, 243, 232, 0.65);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.spread-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: #F5DFB0;
+  background: rgba(25, 8, 10, 0.62);
+  border: 1px solid rgba(245, 223, 176, 0.25);
+  padding: 5px 12px;
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+}
+
+/* Main Stage */
+.stage-viewport {
+  position: fixed;
+  inset: 54px 0 82px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.zoom-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.book-shift {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#flipbook {
+  filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.65));
+}
+
+.flip-page {
+  background: #F7F3E8;
+  overflow: hidden;
+}
+
+.flip-page-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.flip-page-inner .card-canvas {
+  transform-origin: top left;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Side Navigation Arrows */
+.side-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(245, 223, 176, 0.26);
+  background: rgba(24, 7, 10, 0.58);
+  color: #F5DFB0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 25;
+  backdrop-filter: blur(8px);
+  transition: all 0.2s ease;
+}
+
+.side-nav:hover:not(:disabled) {
+  background: rgba(200, 30, 37, 0.85);
+  border-color: #F5DFB0;
+  transform: translateY(-50%) scale(1.06);
+}
+
+.side-nav:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.side-nav-prev {
+  left: 22px;
+}
+
+.side-nav-next {
+  right: 22px;
+}
+
+/* Hint Toast */
+.hint-toast {
+  position: fixed;
+  bottom: 84px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12.5px;
+  color: rgba(247, 243, 232, 0.85);
+  background: rgba(20, 6, 8, 0.72);
+  border: 1px solid rgba(245, 223, 176, 0.2);
+  padding: 6px 14px;
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+  z-index: 25;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+  white-space: nowrap;
+}
+
+.hint-toast.fade-out {
+  opacity: 0;
+}
+
+/* Bottom Control Dock */
+.control-dock {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(24, 7, 10, 0.78);
+  border: 1px solid rgba(245, 223, 176, 0.24);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(14px);
+  z-index: 35;
+  max-width: calc(100vw - 24px);
+}
+
+.dock-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dock-sep {
+  width: 1px;
+  height: 20px;
+  background: rgba(245, 223, 176, 0.2);
+  margin: 0 2px;
+}
+
+.dock-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: #F7F3E8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.dock-btn:hover:not(:disabled) {
+  background: rgba(245, 223, 176, 0.16);
+  color: #F5DFB0;
+}
+
+.dock-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.dock-pill {
+  border: none;
+  background: rgba(245, 223, 176, 0.12);
+  color: #F5DFB0;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+  min-width: 48px;
+  text-align: center;
+}
+
+.dock-pill:hover {
+  background: rgba(245, 223, 176, 0.22);
+}
+
+.page-indicator {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #F5DFB0;
+  min-width: 46px;
+  text-align: center;
+}
+
+.dock-pdf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #C81E25 0%, #9E141A 100%);
+  border: 1px solid rgba(245, 223, 176, 0.45);
+  color: #FFF9EE;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.dock-pdf-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(200, 30, 37, 0.45);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .top-bar {
+    padding: 0 14px;
+    height: 46px;
+  }
+  .top-title {
+    font-size: 14px;
+  }
+  .top-subtitle {
+    display: none;
+  }
+  .stage-viewport {
+    inset: 46px 0 74px 0;
+  }
+  .side-nav {
+    display: none;
+  }
+  .hint-toast {
+    bottom: 72px;
+    font-size: 11px;
+    padding: 4px 10px;
+  }
+  .control-dock {
+    bottom: 12px;
+    padding: 6px 10px;
+    gap: 4px;
+  }
+  .dock-btn {
+    width: 30px;
+    height: 30px;
+  }
+  .dock-pill {
+    display: none;
+  }
+  .dock-pdf-btn span {
+    display: none;
+  }
+  .dock-pdf-btn {
+    padding: 7px 10px;
+  }
+}

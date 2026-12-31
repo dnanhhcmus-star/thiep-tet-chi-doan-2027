@@ -1,0 +1,311 @@
+@import url("../fonts/google-fonts.css");
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.card-canvas {
+  width: 750px;
+  height: 1050px;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 42%, #FAF6EC 0%, #F7F3E8 62%, #EFE8D8 100%);
+  color: #1B365D;
+  font-family: "Be Vietnam Pro", "Montserrat", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  user-select: none;
+}
+
+.card-paper-tex {
+  position: absolute;
+  inset: 0;
+  background-image: url("../assets/paper-texture.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.45;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.card-layer {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+/* ==================== PAGE 1: FRONT COVER ==================== */
+.p1-header {
+  position: absolute;
+  top: 56px;
+  left: 44px;
+  right: 44px;
+  text-align: center;
+  z-index: 5;
+}
+
+.p1-org-1 {
+  font-family: "Be Vietnam Pro", "Montserrat", sans-serif;
+  font-size: 16.5px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  line-height: 1.45;
+  color: #1B365D;
+  text-transform: uppercase;
+}
+
+.p1-org-2 {
+  font-family: "Be Vietnam Pro", "Montserrat", sans-serif;
+  font-size: 19.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  color: #1B365D;
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+.p1-skyline {
+  position: absolute;
+  top: 175px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 660px;
+  height: auto;
+  opacity: 0.17;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.p1-hero {
+  position: absolute;
+  top: 255px;
+  left: 28px;
+  right: 28px;
+  text-align: center;
+  z-index: 6;
+}
+
+.p1-greeting-vi {
+  font-family: "Dancing Script", cursive;
+  font-size: 74px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #C81E25;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.p1-greeting-en-wrap {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.p1-greeting-en {
+  font-family: "Great Vibes", cursive;
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #C81E25;
+  letter-spacing: 0.02em;
+}
+
+.p1-flourish {
+  width: 240px;
+  height: 18px;
+  margin-top: 2px;
+  opacity: 0.85;
+}
+
+.p1-emblem-wrap {
+  position: absolute;
+  top: 545px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 270px;
+  z-index: 6;
+}
+
+.p1-dao {
+  position: absolute;
+  bottom: -8px;
+  left: -12px;
+  width: 345px;
+  height: auto;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.p1-mai {
+  position: absolute;
+  bottom: -8px;
+  right: -12px;
+  width: 345px;
+  height: auto;
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* ==================== PAGE 2: INSIDE LEFT ==================== */
+.p2-center {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 520px;
+  z-index: 4;
+}
+
+.p2-emblem-wrap {
+  width: 290px;
+}
+
+.p2-floral-spray {
+  width: 470px;
+  height: auto;
+  margin-top: -12px;
+  pointer-events: none;
+}
+
+/* ==================== PAGE 3: INSIDE RIGHT ==================== */
+.p3-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -52%);
+  width: 440px;
+  height: 440px;
+  opacity: 0.12;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.p3-wishes {
+  position: absolute;
+  top: 195px;
+  left: 0;
+  right: 0;
+  padding: 0 58px;
+  z-index: 5;
+}
+
+.p3-wish-1 {
+  font-family: "Playfair Display", serif;
+  font-size: 33px;
+  font-weight: 700;
+  font-style: italic;
+  color: #C81E25;
+  line-height: 1.38;
+  margin-left: 0;
+}
+
+.p3-wish-2 {
+  font-family: "Playfair Display", serif;
+  font-size: 35px;
+  font-weight: 700;
+  font-style: italic;
+  color: #C81E25;
+  line-height: 1.38;
+  margin-left: 64px;
+  margin-top: 6px;
+}
+
+.p3-wish-3 {
+  font-family: "Playfair Display", serif;
+  font-size: 29.5px;
+  font-weight: 700;
+  font-style: italic;
+  color: #C81E25;
+  line-height: 1.38;
+  margin-left: 108px;
+  margin-top: 6px;
+  white-space: nowrap;
+}
+
+.p3-subwishes {
+  margin-top: 44px;
+  padding: 0 26px;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 18.5px;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.72;
+  color: #3B2825;
+}
+
+.p3-signature-block {
+  position: absolute;
+  bottom: 72px;
+  right: 64px;
+  width: 310px;
+  text-align: center;
+  z-index: 5;
+}
+
+.p3-sign-svg {
+  width: 210px;
+  height: 76px;
+  margin: 0 auto 4px;
+  display: block;
+}
+
+.p3-signer-name {
+  font-family: "Be Vietnam Pro", "Montserrat", sans-serif;
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #1B365D;
+  text-transform: uppercase;
+}
+
+.p3-signer-title {
+  font-family: "Be Vietnam Pro", "Montserrat", sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #1B365D;
+  text-transform: uppercase;
+  margin-top: 5px;
+}
+
+/* ==================== PAGE 4: BACK COVER ==================== */
+.p4-center {
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 265px;
+  z-index: 4;
+}
+
+/* ==================== FLIPBOOK SPINE SHADOWS ==================== */
+.in-flipbook .card-page-2::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 44px;
+  background: linear-gradient(to left, rgba(28, 16, 12, 0.16), rgba(28, 16, 12, 0.04) 45%, transparent);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.in-flipbook .card-page-3::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 44px;
+  background: linear-gradient(to right, rgba(28, 16, 12, 0.16), rgba(28, 16, 12, 0.04) 45%, transparent);
+  pointer-events: none;
+  z-index: 10;
+}

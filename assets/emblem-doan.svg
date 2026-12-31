@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <!-- Circular text path for outer ring -->
+    <path id="doanTextArc" d="M 200,200 m -154,0 a 154,154 0 1,1 308,0 a 154,154 0 1,1 -308,0" />
+    <clipPath id="innerCircleClip">
+      <circle cx="200" cy="200" r="126" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer rim -->
+  <circle cx="200" cy="200" r="190" fill="none" stroke="#B5843B" stroke-width="5.5" />
+  <circle cx="200" cy="200" r="181" fill="none" stroke="#B5843B" stroke-width="1.8" />
+
+  <!-- Circular organization text -->
+  <text fill="#BF463B" font-family="'Be Vietnam Pro', 'Montserrat', Arial, sans-serif" font-size="22.5" font-weight="800" letter-spacing="2.2">
+    <textPath href="#doanTextArc" startOffset="50%" text-anchor="middle">
+      ĐOÀN THANH NIÊN CỘNG SẢN HỒ CHÍ MINH
+    </textPath>
+  </text>
+
+  <!-- Bottom 5-point divider star -->
+  <polygon points="200,342 204.2,354.5 217.5,354.5 206.8,362.2 210.8,374.8 200,367.2 189.2,374.8 193.2,362.2 182.5,354.5 195.8,354.5" fill="#BF463B" />
+
+  <!-- Inner circle rim -->
+  <circle cx="200" cy="200" r="128" fill="none" stroke="#B5843B" stroke-width="4.5" />
+
+  <!-- Vertical parallel stripes inside inner circle -->
+  <g clip-path="url(#innerCircleClip)" fill="#B5843B" opacity="0.55">
+    <rect x="78" y="70" width="9" height="260" />
+    <rect x="96" y="70" width="9" height="260" />
+    <rect x="114" y="70" width="9" height="260" />
+    <rect x="132" y="70" width="9" height="260" />
+    <rect x="150" y="70" width="9" height="260" />
+    <rect x="168" y="70" width="9" height="260" />
+    <rect x="186" y="70" width="9" height="260" />
+    <rect x="204" y="70" width="9" height="260" />
+    <rect x="222" y="70" width="9" height="260" />
+    <rect x="240" y="70" width="9" height="260" />
+    <rect x="258" y="70" width="9" height="260" />
+    <rect x="276" y="70" width="9" height="260" />
+    <rect x="294" y="70" width="9" height="260" />
+    <rect x="312" y="70" width="9" height="260" />
+  </g>
+
+  <!-- Waving red flag held by youth arm -->
+  <path d="M 136,120 C 174,104 216,128 264,110 C 276,105 288,100 296,95 L 284,165 C 266,174 248,178 228,176 C 194,173 166,162 134,176 Z" fill="#BF463B" />
+
+  <!-- Gold 5-point star on flag -->
+  <polygon points="184,132 188.6,145.6 203,145.6 191.4,154 195.8,167.6 184,159.2 172.2,167.6 176.6,154 165,145.6 179.4,145.6" fill="#C7933E" />
+
+  <!-- Diagonal flagpole -->
+  <path d="M 122,115 L 136,112 L 178,288 L 164,292 Z" fill="#BF463B" />
+
+  <!-- Strong youth arm & rolled sleeve -->
+  <path d="M 164,296 C 195,274 226,256 266,246 L 286,288 C 244,306 208,318 176,322 Z" fill="#B5843B" />
+  <!-- Hand gripping flagpole -->
+  <path d="M 136,232 C 148,224 168,228 174,242 C 179,254 170,270 156,274 C 142,277 128,266 126,252 C 125,242 129,236 136,232 Z" fill="#BF463B" />
+</svg>

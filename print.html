@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>In Thiệp Chúc Tết Xuân Đinh Mùi 2027</title>
+  <link rel="stylesheet" href="./css/card.css" />
+  <style>
+    @page {
+      size: 150mm 210mm;
+      margin: 0;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+    }
+    .print-sheet {
+      width: 150mm;
+      height: 210mm;
+      position: relative;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+    .print-sheet:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+    .print-scale {
+      width: 750px;
+      height: 1050px;
+      transform: scale(0.7559055);
+      transform-origin: top left;
+    }
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="print-root"></div>
+  <script src="./config.js"></script>
+  <script src="./js/card-renderer.js"></script>
+  <script>
+    (function () {
+      var pages = window.CardRenderer.renderAllPages(window.CARD_CONFIG);
+      var root = document.getElementById("print-root");
+      root.innerHTML = pages
+        .map(function (html) {
+          return '<div class="print-sheet"><div class="print-scale">' + html + "</div></div>";
+        })
+        .join("");
+    })();
+  </script>
+</body>
+</html>
