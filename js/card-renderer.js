@@ -31,8 +31,8 @@
       '        font-family="\'Playfair Display\', serif" font-size="76" font-weight="700" letter-spacing="1">' +
       suffix +
       "  </text>" +
-      // Tapered horizontal crimson calligraphic brush stroke across '27'
-      '  <path d="M 164 89 C 194 82, 240 80, 286 85 C 292 86, 294 89, 288 91 C 254 90, 204 92, 166 95 C 160 95, 159 91, 164 89 Z" fill="#C81E25" opacity="0.92" />' +
+      // Tapered horizontal crimson calligraphic dry-brush swoop across '27'
+      '  <path d="M 158 92 C 190 83, 232 76, 286 73 C 292 73, 293 76, 287 78 C 242 82, 198 88, 161 97 C 156 98, 154 94, 158 92 Z" fill="#C81E25" opacity="0.88" />' +
       // Bottom subtext 'HAPPY NEW YEAR'
       '  <text x="160" y="148" text-anchor="middle" fill="#1B365D" ' +
       '        font-family="\'Be Vietnam Pro\', \'Montserrat\', sans-serif" font-size="13.5" font-weight="600" letter-spacing="4.2">' +
@@ -107,8 +107,8 @@
       "    </div>" +
       '    <div class="p3-signature-block">' +
       '      <svg class="p3-sign-svg" viewBox="0 0 220 80" xmlns="http://www.w3.org/2000/svg">' +
-      '        <path d="M 24 54 C 34 22, 52 14, 48 44 C 45 64, 30 62, 42 46 C 56 28, 72 20, 68 48 C 66 58, 78 44, 86 38 C 94 32, 92 50, 102 46 C 114 41, 122 24, 130 22 C 134 21, 124 52, 138 46 C 150 40, 160 32, 168 38 C 174 43, 182 36, 198 30" fill="none" stroke="#1E40AF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />' +
-      '        <path d="M 38 64 C 82 58, 138 56, 192 60" fill="none" stroke="#1E40AF" stroke-width="1.8" stroke-linecap="round" opacity="0.88" />' +
+      '        <path d="M 22 52 C 26 24, 46 12, 54 20 C 60 26, 40 58, 34 62 C 28 66, 48 44, 64 34 C 72 29, 70 48, 78 44 C 86 40, 92 26, 98 32 C 102 36, 96 48, 106 44 C 116 40, 128 18, 138 16 C 144 15, 126 52, 138 48 C 148 44, 158 32, 166 36 C 172 39, 168 46, 178 42 C 188 38, 198 30, 208 26" fill="none" stroke="#1E40AF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />' +
+      '        <path d="M 32 66 C 84 58, 146 56, 202 61" fill="none" stroke="#1E40AF" stroke-width="1.6" stroke-linecap="round" opacity="0.86" />' +
       "      </svg>" +
       '      <div class="p3-signer-name">' + esc(config.signerName) + "</div>" +
       '      <div class="p3-signer-title">' + esc(config.signerTitle) + "</div>" +

@@ -179,9 +179,9 @@
   top: 50%;
   left: 50%;
   transform: translate(-50%, -52%);
-  width: 440px;
-  height: 440px;
-  opacity: 0.12;
+  width: 410px;
+  height: auto;
+  opacity: 0.13;
   pointer-events: none;
   z-index: 2;
 }
